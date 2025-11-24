@@ -1,0 +1,17 @@
+package com.example.paginated_api.model;
+
+import java.util.List;
+
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+public class ExternalUsersResponse {
+    private List<User> users;
+    private int total;
+    private int skip;
+    private int limit;
+}
